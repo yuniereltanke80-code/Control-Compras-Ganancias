@@ -130,6 +130,6 @@ public class MainActivity extends Activity {
         for(String s:head){c.drawText(s,32,y,paint);y+=16;}
         for(Purchase p:items){if(y>800)break;c.drawText(p.date+" | "+p.name+" | "+p.qty+" "+p.unit,32,y,paint);y+=14;
             c.drawText("Compra/u "+money(p.buy)+" | Venta/u "+money(p.sell)+" | Inversión "+money(p.investment())+" | Ganancia "+money(p.profit()),32,y,paint);y+=20;}
-        doc.finishPage(page);getContentResolver().openOutputStream(uri).writeTo(doc);doc.close();
+        doc.finishPage(page);java.io.OutputStream out=getContentResolver().openOutputStream(uri);if(out==null)throw new java.io.IOException("No se pudo abrir el archivo");doc.writeTo(out);out.close();doc.close();
     }
 }
