@@ -11,3 +11,6 @@ Aplicación Android para registrar compras de productos y calcular inversión, i
 
 ## Compilar
 El flujo de GitHub Actions compila el APK automáticamente al subir cambios. El archivo APK se publica como artefacto descargable en la ejecución del flujo.
+
+## Estado del proyecto
+Primera versión de la aplicación en desarrollo. El APK se genera desde GitHub Actions.
