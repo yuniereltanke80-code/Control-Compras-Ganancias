@@ -14,3 +14,5 @@ El flujo de GitHub Actions compila el APK automáticamente al subir cambios. El 
 
 ## Estado del proyecto
 Primera versión de la aplicación en desarrollo. El APK se genera desde GitHub Actions.
+
+La interfaz organiza las compras en notas con varios productos, fecha y búsqueda por nombre o fecha.
